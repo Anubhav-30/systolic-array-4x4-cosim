@@ -141,4 +141,4 @@ Systolic arrays perform the dense matrix multiplications at the heart of neural 
 
 ## Author
 
-Built by **Anubhav**.
+Built by **Anubhav**
