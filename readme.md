@@ -15,6 +15,11 @@ This project solves that bottleneck using a **weight-stationary systolic array**
 
 ---
 
+> **Live 3D Visualizer:** [Launch Interactive Simulation](https://neon-biscotti-b9c1d2.netlify.app/)
+> Try the side-by-side sequential CPU vs. 3D systolic array simulator directly in your browser.
+
+ ---
+
 ## Architecture & Microarchitecture
 
 ### 1. Processing Element (`rtl/pe_cell.v`)
